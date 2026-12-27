@@ -1,6 +1,6 @@
 name: Deploy to GitHub Pages
 
-# Publishes main at https://bell-kevin.github.io/firemanApp/ after its tests pass.
+# Publishes main at https://bell-kevin.github.io/fireground-worksheet/ after its tests pass.
 # Needs Settings > Pages > Source set to "GitHub Actions" once.
 on:
   push:
