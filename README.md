@@ -4,7 +4,7 @@ An electronic version of the worksheet an incident commander fills in at a fire.
 It runs in the browser on a tablet, a phone or a computer. Any fire department can
 use it, with its own name, crews, times and lists.
 
-**Use it at [bell-kevin.github.io/firemanApp](https://bell-kevin.github.io/firemanApp/).**
+**Use it at [bell-kevin.github.io/fireground-worksheet](https://bell-kevin.github.io/fireground-worksheet/).**
 
 **This is an aid, not an accountability system.** Keep using your department's own
 tags, boards and radio procedures. A phone can break, lock or run out of battery.

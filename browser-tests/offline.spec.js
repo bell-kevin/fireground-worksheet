@@ -22,7 +22,7 @@ async function site() {
   const held = [];
   const server = createServer(async (req, res) => {
     hits += 1;
-    const path = new URL(req.url, "http://x").pathname.replace("/firemanApp/", "") || "index.html";
+    const path = new URL(req.url, "http://x").pathname.replace("/fireground-worksheet/", "") || "index.html";
     if (path === "icon-512.png" && trouble === "missing") return res.writeHead(503).end();
     if (path === "icon-512.png" && trouble === "stuck") await new Promise((r) => held.push(r));
     try {
@@ -36,7 +36,7 @@ async function site() {
   });
   await new Promise((r) => server.listen(0, r));
   return {
-    url: `http://localhost:${server.address().port}/firemanApp/`,
+    url: `http://localhost:${server.address().port}/fireground-worksheet/`,
     publish: (v) => (version = v),
     hits: () => hits,
     trouble(kind) {
@@ -197,7 +197,7 @@ test("closed completely in the middle of an incident, the app may open newer, wi
   await beside.goto(new URL("/elsewhere.html", s.url).href);
   await page.close();
   await beside.waitForFunction(() =>
-    navigator.serviceWorker.getRegistration("/firemanApp/").then((r) => !r.waiting && r.active?.state === "activated")
+    navigator.serviceWorker.getRegistration("/fireground-worksheet/").then((r) => !r.waiting && r.active?.state === "activated")
   );
 
   const again = await context.newPage();
